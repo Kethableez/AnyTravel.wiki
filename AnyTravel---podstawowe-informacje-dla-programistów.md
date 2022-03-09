@@ -32,3 +32,16 @@ W terminalu w folderze /api: `npm run dev`
 ***
 **Important** Po każdej edycji i zapisie pliku następuje automatyczna rekompilacja więc nie trzeba za każdym razem odpalać na nowo (chyba że tworzymy nowe pliki z poziomu cli)
 ***
+
+# Praca z repozytorium
+**NIE PUSHUJEMY DO MAINA! PRACUJEMY NA OSOBNYCH BRANCHACH**
+
+Obowiązują zasady 
+- Praca na oddzielnych branchach, po skończeniu danej funkcjonalności Merge Request i inna osoba testuje.
+- Nazwa brancha - `rodzaj_taska/który_projekt/nazwa_taska` np: `feature/fe/user_authorization`, `bugfix/be/notification_system` (be - backend, fe - frontend)
+
+# Przydatne linki:
+- [Dokumentacja Angulara](https://angular.io/docs)
+- [Dokumentacja mongoose (MongoDB z node.js)](https://mongoosejs.com/docs/api.html)
+- [Seria poradników do node.js z typescriptem](https://www.youtube.com/watch?v=vyz47fUXcxU&list=PLdSnLYEzOTtoUdcTeSHuEn8B3VqIbbfuO)
+- Przyjaciele programisty: [gugle](https://www.google.com/), [stack](https://stackoverflow.com/)
