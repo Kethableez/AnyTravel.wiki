@@ -1,1 +1,5 @@
-# Tu będzie coś napisane ale jeszcze nie ma nic XD
+# Słowem wstępu
+
+# Frontend
+
+# Backend
