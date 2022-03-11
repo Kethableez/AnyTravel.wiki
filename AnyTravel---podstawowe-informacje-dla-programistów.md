@@ -38,7 +38,7 @@ W terminalu w folderze /api: `npm run dev`
 
 Obowiązują zasady 
 - Praca na oddzielnych branchach, po skończeniu danej funkcjonalności Merge Request i inna osoba testuje.
-- Nazwa brancha - `rodzaj_taska/który_projekt/nazwa_taska` np: `feature/fe/user_authorization`, `bugfix/be/notification_system` (be - backend, fe - frontend)
+- Nazwa brancha - `rodzaj_taska/który_projekt-nazwa_taska` np: `feature/FE-user_authorization`, `bugfix/BE-notification_system` (BE - backend, FE - frontend)
 
 # Przydatne linki:
 - [Dokumentacja Angulara](https://angular.io/docs)
