@@ -13,7 +13,7 @@ Odpalamy terminal (preferowany cmder, cmd - na Powershellu to nie zadziała) i w
 W terminalu w folderze /app odpalamy komendę `npm install` - zainstaluje to wszystkie zależności które znajdują się w pliku package.json
 
 ## Uruchamianie
-W terminalu w folderze /app: `ng serve`
+W terminalu w folderze /app: `ng serve -c local`
 
 ***
 
