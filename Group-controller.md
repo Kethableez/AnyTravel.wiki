@@ -1,5 +1,3 @@
-# GroupController
-
 ## `POST {apiUrl}/group/create`
 Tworzy nową grupę wycieczkową<br>
 Wymagania: Zalogowany użytkownik<br>
