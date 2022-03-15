@@ -5,7 +5,7 @@
 
 ### Controllers:
 - [User controller](https://github.com/Kethableez/AnyTravel/wiki/User-Controller)
-
+- [Group controller](https://github.com/Kethableez/AnyTravel/wiki/Group-controller)
 
 ***
 
