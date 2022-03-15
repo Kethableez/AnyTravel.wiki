@@ -1,4 +1,3 @@
-# UserController
 ## `GET {apiUrl}/user/data`
 Pobiera dane zalogowanego użytkownika<br>
 Response:
