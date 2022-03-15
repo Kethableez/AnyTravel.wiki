@@ -140,7 +140,7 @@ Response:
 
 ### `POST {apiUrl}/group/create`
 Tworzy nową grupę wycieczkową<br>
-Wymagania: Zalogowany użytkownik
+Wymagania: Zalogowany użytkownik<br>
 Payload:
 ```
 {
