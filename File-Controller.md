@@ -1,7 +1,7 @@
-`GET {apiUrl}/file/download/:selector/:filename`
+## `GET {apiUrl}/file/download/:selector/:filename`
 Pobiera plik o podanym selektorze oraz nazwie<br>
 
-`POST {apiUrl}/file/upload/:selector`
+## `POST {apiUrl}/file/upload/:selector`
 Przesyła plik<br>
 Wymagania: Zalogowany użytkownik<br>
 Response:
@@ -12,7 +12,7 @@ Response:
 }
 ```
 
-`POST {apiUrl}/file/delete/:selector/:filename`
+## `POST {apiUrl}/file/delete/:selector/:filename`
 Usuwa plik o podanym selektorze oraz nazwie<br>
 Wymagania: Zalogowany użytkownik<br>
 Response:
