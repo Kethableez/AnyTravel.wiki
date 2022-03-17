@@ -4,8 +4,11 @@
 - **remote:**
 
 ### Controllers:
-- [User controller](https://github.com/Kethableez/AnyTravel/wiki/User-Controller)
-- [Group controller](https://github.com/Kethableez/AnyTravel/wiki/Group-controller)
+- [User Controller](https://github.com/Kethableez/AnyTravel/wiki/User-controller)
+- [Group Controller](https://github.com/Kethableez/AnyTravel/wiki/Group-controller)
+- [Attraction Controller](https://github.com/Kethableez/AnyTravel/wiki/Attraction-controller)
+- [File Controller](https://github.com/Kethableez/AnyTravel/wiki/File-controller)
+
 
 ***
 
